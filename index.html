@@ -3,39 +3,39 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Keshava Solutions</title>
-<meta name="claude:search" content="Company website for Keshava Solutions, an IT services and consulting firm that also builds its own products, Ratevya and Nirikhshan. Open a page for each service such as AWS, Kubernetes, DevOps and Cybersecurity. Near-black page with large two-weight headlines, white pill buttons, rounded cards, a dot-matrix K logo, an animated DevOps pipeline, an API integration network with moving data packets, floating API call chips in the hero, a glowing saffron-to-violet light band and a full-page animated dotted background that ripples and lights up under the cursor.">
+<title>Keshava Solutions | IT services, consulting and products</title>
+<meta name="description" content="Keshava Solutions provides IT services and consulting: AWS, Azure, Kubernetes, DevOps, cybersecurity and API integration. We also build Ratevya and Nirikhshan.">
+<meta name="theme-color" content="#050508">
+<link rel="canonical" href="https://keshavapowerengineering-star.github.io/keshava-solutions-website/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Keshava Solutions">
+<meta property="og:title" content="Keshava Solutions | IT services, consulting and products">
+<meta property="og:description" content="Keshava Solutions provides IT services and consulting: AWS, Azure, Kubernetes, DevOps, cybersecurity and API integration. We also build Ratevya and Nirikhshan.">
+<meta property="og:url" content="https://keshavapowerengineering-star.github.io/keshava-solutions-website/">
+<meta property="og:image" content="https://keshavapowerengineering-star.github.io/keshava-solutions-website/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
-<style>
-/* Plan: near-black, saffron -> rose -> violet light as the only color, soft dot field behind everything.
-   Layout: big two-weight headlines (bold line, light line), pill buttons, rounded dark cards, one glowing light band. */
-:root{
-  --bg:#050508; --card:rgba(13,14,21,.84); --line:rgba(255,255,255,.10);
-  --text:#f6f6fb; --muted:#9b9db6; --saffron:#ffa43b; --rose:#ff5fa2; --violet:#8b6dff; --peach:#ffe2bf;
-  --glow:linear-gradient(90deg,#ffa43b,#ff5fa2 55%,#8b6dff);
-  --sans:"Onest",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
-  color-scheme:dark;
+<link rel="stylesheet" href="assets/css/styles.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Organization",
+ "name": "Keshava Solutions",
+ "url": "https://keshavapowerengineering-star.github.io/keshava-solutions-website/",
+ "logo": "https://keshavapowerengineering-star.github.io/keshava-solutions-website/assets/favicon.svg",
+ "telephone": "+919938906602",
+ "email": "hello@keshavasolutions.com",
+ "description": "IT services, consulting and products including Ratevya and Nirikhshan."
 }
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:1.0625rem;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-a:focus-visible,button:focus-visible{outline:2px solid var(--saffron);outline-offset:4px}
-h1,h2,h3{letter-spacing:-.035em;text-wrap:balance}
-h1,h2{font-weight:300;line-height:1.04}
-h1 b,h2 b{font-weight:700;display:block}
-.wrap{width:100%;max-width:none;margin:0;padding:0 clamp(20px,4.5vw,88px)}
-.mono{font-family:var(--mono);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
-#dots{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
-main,header,footer{position:relative;z-index:1}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
+</script>
 </head>
 <body>
 <canvas id="dots" aria-hidden="true"></canvas>
-
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <linearGradient id="kg" x1="0" y1="0" x2="1" y2="1">
@@ -50,28 +50,6 @@ main,header,footer{position:relative;z-index:1}
     </g>
   </symbol>
 </svg>
-
-<style>
-.nav{position:sticky;top:0;z-index:5;background:rgba(5,5,8,.74);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
-.brand{display:flex;align-items:center;gap:12px}
-.brand svg{width:34px;height:34px;flex:none}
-.brand b{font-weight:600;font-size:.85rem;letter-spacing:.22em;text-transform:uppercase;line-height:1}
-.brand b span{color:var(--muted);font-weight:400}
-.nav ul{display:flex;gap:32px;list-style:none;padding:0}
-.nav ul a{font-size:.9rem;color:var(--muted);transition:color .2s}
-.nav ul a:hover{color:var(--text)}
-.pill{display:inline-flex;align-items:center;gap:12px;padding:6px 6px 6px 22px;border-radius:999px;background:#fff;color:#08080c;font-weight:600;font-size:.95rem;transition:background .2s,transform .2s}
-.pill i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#08080c;color:#fff;font-style:normal;font-size:.95rem;transition:transform .25s}
-.pill:hover{background:var(--peach)}
-.pill:hover i{transform:translateX(3px)}
-.pill.line{background:transparent;color:var(--text);border:1px solid var(--line);padding:0 22px;height:46px}
-.pill.line:hover{border-color:var(--saffron);color:var(--saffron);background:transparent}
-.nav .pill{padding:4px 4px 4px 18px;font-size:.88rem}
-.nav .pill i{width:30px;height:30px}
-@media (max-width:760px){.nav ul{display:none}}
-@media (max-width:420px){.brand b span{display:none}}
-</style>
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Keshava Solutions home">
@@ -88,26 +66,8 @@ main,header,footer{position:relative;z-index:1}
     <a class="pill" href="#contact">Talk to us <i aria-hidden="true">&rarr;</i></a>
   </div>
 </header>
-
 <main id="top">
-<style>
-.hero{position:relative;padding:clamp(64px,10vw,140px) 0 clamp(56px,7vw,96px)}
-.hero .wrap{position:relative;z-index:1}
-.chips{position:absolute;inset:0 0 0 48%;overflow:hidden;pointer-events:none}
-.chip{position:absolute;left:var(--x);top:var(--y);display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border:1px solid var(--line);border-radius:999px;background:rgba(10,10,16,.72);font-family:var(--mono);font-size:.7rem;color:#c9cadc;white-space:nowrap;opacity:0;animation:rise var(--d) ease-in-out infinite;animation-delay:var(--dl)}
-.chip::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--saffron)}
-.chip.v::before{background:var(--violet)}
-.chip.r::before{background:var(--rose)}
-@keyframes rise{0%{opacity:0;transform:translateY(34px)}18%,68%{opacity:.8}100%{opacity:0;transform:translateY(-80px)}}
-@media (max-width:900px){.chips{display:none}}
-.hero h1{font-size:clamp(3rem,9vw,10rem);max-width:13em}
-.hero p{font-size:clamp(1.05rem,1.6vw,1.35rem);color:var(--muted);max-width:34em;margin:clamp(24px,3vw,40px) 0 clamp(28px,4vw,44px)}
-.hero p b{color:var(--text);font-weight:500}
-.hero .cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
-.aurora{position:relative;height:clamp(200px,28vw,380px);overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 28%,#000 72%,transparent);mask-image:linear-gradient(transparent,#000 28%,#000 72%,transparent)}
-.aurora i{position:absolute;left:-12%;right:-12%;top:var(--t);height:var(--h);background:linear-gradient(90deg,transparent 0%,var(--c1) 30%,var(--c2) 62%,transparent 100%);filter:blur(var(--b));opacity:var(--o);animation:drift var(--s) ease-in-out infinite alternate}
-@keyframes drift{from{transform:translateX(-7%)}to{transform:translateX(7%)}}
-</style>
+
 <section class="hero">
   <div class="chips" aria-hidden="true">
     <span class="chip" style="--x:10%;--y:8%;--d:9s;--dl:0s">GET /v1/rates &middot; 200</span>
@@ -139,21 +99,6 @@ main,header,footer{position:relative;z-index:1}
   <i style="--t:84%;--h:6px;--b:3px;--o:.7;--s:7s;--c1:#b9a6ff;--c2:#ff9ac4"></i>
 </div>
 
-<style>
-.feature{margin:calc(-1 * clamp(56px,9vw,120px)) 0 0;position:relative}
-.feat-card{display:flex;gap:24px;align-items:center;background:var(--peach);color:#17110a;border-radius:20px;padding:10px 28px 10px 10px;max-width:640px;flex-wrap:wrap}
-.feat-art{display:grid;place-items:center;width:150px;height:150px;border-radius:14px;background:#0b0b12;flex:none}
-.feat-art svg{width:76px;height:76px}
-.feat-card h3{font-size:1.45rem;font-weight:600;letter-spacing:-.02em}
-.feat-card p{font-size:.98rem;line-height:1.5;margin:6px 0 14px;color:#4b3f31;max-width:24em}
-.feat-card a{display:inline-block;background:#0b0b12;color:#fff;font-weight:600;font-size:.92rem;padding:9px 20px;border-radius:999px}
-.feat-card a:hover{background:#2a2430}
-@media (max-width:560px){.feat-card{padding:10px}.feat-art{width:100%;height:110px}.feat-card>div:last-child{padding:6px 12px 12px}}
-.strip{margin-top:clamp(56px,7vw,96px);border-block:1px solid var(--line);background:rgba(5,5,8,.7)}
-.strip .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px 40px;flex-wrap:wrap;padding-block:36px}
-.strip span{font-weight:600;font-size:clamp(1.05rem,1.8vw,1.5rem);letter-spacing:-.02em;color:#c5c6d8}
-.strip span:nth-child(even){font-weight:300;color:var(--muted)}
-</style>
 <section class="feature">
   <div class="wrap">
     <div class="feat-card">
@@ -170,21 +115,6 @@ main,header,footer{position:relative;z-index:1}
   <span>AWS</span><span>Azure</span><span>Kubernetes</span><span>DevOps</span><span>Cybersecurity</span><span>Ratevya</span><span>Nirikhshan</span>
 </div></div>
 
-<style>
-.sec{padding:clamp(72px,10vw,136px) 0}
-.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(32px,5vw,56px)}
-.sec-head h2{font-size:clamp(2.4rem,5.6vw,4.9rem)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.svc{position:relative;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;min-height:250px;display:flex;flex-direction:column;justify-content:space-between;gap:36px;transition:border-color .3s}
-.svc::before{content:"";position:absolute;right:-90px;top:-90px;width:220px;height:220px;border-radius:50%;background:var(--glow);filter:blur(60px);opacity:.0;transition:opacity .4s}
-.svc:hover{border-color:rgba(255,164,59,.55)}
-.svc:hover::before{opacity:.35}
-.svc h3{position:relative;font-size:1.6rem;font-weight:600;line-height:1.1;margin-bottom:10px}
-.svc p{position:relative;color:var(--muted);font-size:.97rem;line-height:1.55}
-@media (min-width:1500px){.cards{grid-template-columns:repeat(4,1fr)}}
-@media (max-width:960px){.cards{grid-template-columns:1fr 1fr}}
-@media (max-width:620px){.cards{grid-template-columns:1fr}.svc{min-height:0}}
-</style>
 <section class="sec" id="services">
   <div class="wrap">
     <div class="sec-head">
@@ -192,52 +122,22 @@ main,header,footer{position:relative;z-index:1}
       <a class="pill line" href="#contact">Start a project</a>
     </div>
     <div class="cards">
-      <a class="svc" href="#svc-aws"><span class="mono">01</span><div><h3>AWS</h3><p>Architecture, migration, serverless and operations on Amazon Web Services.</p><span class="go">View service &rarr;</span></div></a>
-      <a class="svc" href="#svc-azure"><span class="mono">02</span><div><h3>Azure</h3><p>Cloud solutions, identity and hybrid setups on Microsoft Azure.</p><span class="go">View service &rarr;</span></div></a>
-      <a class="svc" href="#svc-gcp"><span class="mono">03</span><div><h3>Google Cloud</h3><p>Managed services, containers and data platforms on Google Cloud.</p><span class="go">View service &rarr;</span></div></a>
-      <a class="svc" href="#svc-kubernetes"><span class="mono">04</span><div><h3>Kubernetes</h3><p>Containers, clusters and releases that scale and recover on their own.</p><span class="go">View service &rarr;</span></div></a>
-      <a class="svc" href="#svc-docker"><span class="mono">05</span><div><h3>Docker &amp; containers</h3><p>Containerize applications for consistent builds and easy deployment.</p><span class="go">View service &rarr;</span></div></a>
-      <a class="svc" href="#svc-devops"><span class="mono">06</span><div><h3>DevOps &amp; CI/CD</h3><p>Automated pipelines and environments for faster, safer releases.</p><span class="go">View service &rarr;</span></div></a>
-      <a class="svc" href="#svc-terraform"><span class="mono">07</span><div><h3>Terraform &amp; infrastructure as code</h3><p>Infrastructure defined in code, so environments are repeatable and reviewable.</p><span class="go">View service &rarr;</span></div></a>
-      <a class="svc" href="#svc-monitoring"><span class="mono">08</span><div><h3>Monitoring &amp; observability</h3><p>Metrics, logs and alerts that show problems before customers feel them.</p><span class="go">View service &rarr;</span></div></a>
-      <a class="svc" href="#svc-cybersecurity"><span class="mono">09</span><div><h3>Cybersecurity</h3><p>Security reviews, hardening and monitoring for systems and data.</p><span class="go">View service &rarr;</span></div></a>
-      <a class="svc" href="#svc-api"><span class="mono">10</span><div><h3>API &amp; system integration</h3><p>APIs, webhooks and data flows that connect your business systems.</p><span class="go">View service &rarr;</span></div></a>
-      <a class="svc" href="#svc-qa"><span class="mono">11</span><div><h3>QA &amp; test automation</h3><p>Automated testing and release checks that catch problems early.</p><span class="go">View service &rarr;</span></div></a>
-      <a class="svc" href="#svc-ai"><span class="mono">12</span><div><h3>AI &amp; automation</h3><p>Workflow automation and practical AI that remove repetitive work.</p><span class="go">View service &rarr;</span></div></a>
+      <a class="svc" href="services/aws.html"><span class="mono">01</span><div><h3>AWS</h3><p>Architecture, migration, serverless and operations on Amazon Web Services.</p><span class="go">View service &rarr;</span></div></a>
+      <a class="svc" href="services/azure.html"><span class="mono">02</span><div><h3>Azure</h3><p>Cloud solutions, identity and hybrid setups on Microsoft Azure.</p><span class="go">View service &rarr;</span></div></a>
+      <a class="svc" href="services/gcp.html"><span class="mono">03</span><div><h3>Google Cloud</h3><p>Managed services, containers and data platforms on Google Cloud.</p><span class="go">View service &rarr;</span></div></a>
+      <a class="svc" href="services/kubernetes.html"><span class="mono">04</span><div><h3>Kubernetes</h3><p>Containers, clusters and releases that scale and recover on their own.</p><span class="go">View service &rarr;</span></div></a>
+      <a class="svc" href="services/docker.html"><span class="mono">05</span><div><h3>Docker &amp; containers</h3><p>Containerize applications for consistent builds and easy deployment.</p><span class="go">View service &rarr;</span></div></a>
+      <a class="svc" href="services/devops.html"><span class="mono">06</span><div><h3>DevOps &amp; CI/CD</h3><p>Automated pipelines and environments for faster, safer releases.</p><span class="go">View service &rarr;</span></div></a>
+      <a class="svc" href="services/terraform.html"><span class="mono">07</span><div><h3>Terraform &amp; infrastructure as code</h3><p>Infrastructure defined in code, so environments are repeatable and reviewable.</p><span class="go">View service &rarr;</span></div></a>
+      <a class="svc" href="services/monitoring.html"><span class="mono">08</span><div><h3>Monitoring &amp; observability</h3><p>Metrics, logs and alerts that show problems before customers feel them.</p><span class="go">View service &rarr;</span></div></a>
+      <a class="svc" href="services/cybersecurity.html"><span class="mono">09</span><div><h3>Cybersecurity</h3><p>Security reviews, hardening and monitoring for systems and data.</p><span class="go">View service &rarr;</span></div></a>
+      <a class="svc" href="services/api.html"><span class="mono">10</span><div><h3>API &amp; system integration</h3><p>APIs, webhooks and data flows that connect your business systems.</p><span class="go">View service &rarr;</span></div></a>
+      <a class="svc" href="services/qa.html"><span class="mono">11</span><div><h3>QA &amp; test automation</h3><p>Automated testing and release checks that catch problems early.</p><span class="go">View service &rarr;</span></div></a>
+      <a class="svc" href="services/ai.html"><span class="mono">12</span><div><h3>AI &amp; automation</h3><p>Workflow automation and practical AI that remove repetitive work.</p><span class="go">View service &rarr;</span></div></a>
     </div>
   </div>
 </section>
 
-<style>
-.ops-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.panel{position:relative;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(20px,2.6vw,32px)}
-.panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px}
-.panel-head h3{font-size:1.35rem;font-weight:600;letter-spacing:-.02em}
-.live{display:inline-flex;gap:8px;align-items:center}
-.live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--saffron);animation:blink 1.6s ease-in-out infinite}
-@keyframes blink{50%{opacity:.2}}
-.pipe{display:grid;grid-template-columns:repeat(5,1fr);position:relative;margin:6px 0 28px}
-.pipe::before{content:"";position:absolute;top:17px;left:10%;right:10%;height:2px;background:var(--line)}
-.pipe::after{content:"";position:absolute;top:17px;width:70px;height:2px;background:linear-gradient(90deg,transparent,var(--saffron),var(--rose),transparent);opacity:0;animation:run 10s linear infinite}
-@keyframes run{0%{left:calc(10% - 35px);opacity:1}64%{left:calc(90% - 35px);opacity:1}70%,100%{left:calc(90% - 35px);opacity:0}}
-.stage{position:relative;z-index:1;display:grid;justify-items:center;gap:10px;font-size:.78rem;color:var(--muted);text-align:center}
-.stage i{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#0a0a10;border:1px solid var(--line);font-style:normal;font-family:var(--mono);font-size:.7rem;color:var(--muted);animation:stage 10s linear infinite;animation-delay:calc(var(--i) * 1.6s - 0.2s)}
-@keyframes stage{0%{border-color:var(--line);color:var(--muted);box-shadow:none}3%,16%{border-color:var(--saffron);color:var(--saffron);box-shadow:0 0 20px rgba(255,164,59,.6)}22%,90%{border-color:rgba(255,255,255,.3);color:#fff;box-shadow:none}100%{border-color:var(--line);color:var(--muted)}}
-.term{font-family:var(--mono);font-size:.76rem;line-height:1.9;background:#06060b;border:1px solid var(--line);border-radius:14px;padding:16px 18px;min-height:176px;color:#c9cadc;overflow:hidden}
-.term div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.term .ok{color:var(--saffron)}
-.term .dim{color:var(--muted)}
-.term .caret{display:inline-block;width:7px;height:1em;vertical-align:-2px;background:var(--saffron);animation:blink 1s steps(1) infinite}
-#hub{display:block;width:100%;height:300px}
-.apilog{font-family:var(--mono);font-size:.74rem;line-height:1.9;color:#c9cadc;margin-top:14px;border-top:1px solid var(--line);padding-top:12px;min-height:104px}
-.apilog div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.apilog b{font-weight:400;color:var(--saffron)}
-.apilog span{color:var(--muted)}
-.stack{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-.stack span,.stack a{padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:rgba(5,5,8,.7);font-size:.88rem;color:#c9cadc;transition:border-color .2s,color .2s}
-.stack span:hover,.stack a:hover{border-color:var(--saffron);color:var(--saffron)}
-@media (max-width:900px){.ops-grid{grid-template-columns:1fr}}
-</style>
 <section class="sec" id="devops">
   <div class="wrap">
     <div class="sec-head">
@@ -263,29 +163,11 @@ main,header,footer{position:relative;z-index:1}
       </div>
     </div>
     <div class="stack" aria-label="Technologies we work with">
-      <a href="#svc-kubernetes">Docker</a><a href="#svc-kubernetes">Kubernetes</a><a href="#svc-terraform">Terraform</a><a href="#svc-devops">CI/CD</a><a href="#svc-api">REST</a><a href="#svc-api">GraphQL</a><a href="#svc-api">Webhooks</a><a href="#svc-aws">AWS</a><a href="#svc-azure">Azure</a><a href="#svc-gcp">Google Cloud</a><a href="#svc-monitoring">Monitoring</a><a href="#svc-monitoring">Observability</a>
+      <a href="services/kubernetes.html">Docker</a><a href="services/kubernetes.html">Kubernetes</a><a href="services/terraform.html">Terraform</a><a href="services/devops.html">CI/CD</a><a href="services/api.html">REST</a><a href="services/api.html">GraphQL</a><a href="services/api.html">Webhooks</a><a href="services/aws.html">AWS</a><a href="services/azure.html">Azure</a><a href="services/gcp.html">Google Cloud</a><a href="services/monitoring.html">Monitoring</a><a href="services/monitoring.html">Observability</a>
     </div>
   </div>
 </section>
 
-<style>
-.prod-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.prod{position:relative;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(26px,3.4vw,44px);min-height:460px;display:flex;flex-direction:column;justify-content:space-between;gap:56px;transition:border-color .3s}
-.prod::before{content:"";position:absolute;right:-140px;bottom:-160px;width:440px;height:440px;border-radius:50%;filter:blur(90px);opacity:.38;transition:opacity .4s;background:radial-gradient(circle,var(--g1),var(--g2) 70%,transparent)}
-.prod.a{--g1:#ffa43b;--g2:#ff5fa2}
-.prod.b{--g1:#8b6dff;--g2:#ff5fa2}
-.prod:hover{border-color:rgba(255,255,255,.3)}
-.prod:hover::before{opacity:.6}
-.prod>*{position:relative}
-.prod h3{font-size:clamp(3rem,7vw,6.2rem);font-weight:700;letter-spacing:-.05em;line-height:.95;margin:16px 0 18px}
-.prod p{color:#b5b7cc;max-width:26em}
-.soon{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:16px 32px;flex-wrap:wrap;border:1px dashed rgba(255,255,255,.22);border-radius:20px;padding:24px clamp(24px,3.4vw,44px);background:rgba(5,5,8,.6)}
-.soon h3{font-size:clamp(1.4rem,2.4vw,2rem);font-weight:300;letter-spacing:-.03em}
-.soon h3 b{font-weight:700}
-.soon p{color:var(--muted);font-size:.96rem}
-.note{margin-top:18px}
-@media (max-width:820px){.prod-grid{grid-template-columns:1fr}.prod{min-height:380px}}
-</style>
 <section class="sec" id="products">
   <div class="wrap">
     <div class="sec-head">
@@ -317,17 +199,6 @@ main,header,footer{position:relative;z-index:1}
   </div>
 </section>
 
-<style>
-.approach-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(32px,6vw,96px);align-items:start}
-.approach-grid h2{font-size:clamp(2.4rem,5.2vw,4.4rem)}
-.approach-grid .sub{color:var(--muted);margin-top:22px;max-width:24em}
-.rows{border-left:2px solid transparent;border-image:linear-gradient(180deg,#ffa43b,#ff5fa2,#8b6dff) 1;background:linear-gradient(90deg,rgba(5,5,8,.7),transparent)}
-.row{display:grid;grid-template-columns:44px minmax(0,1fr);gap:8px 16px;padding:26px 0 26px 28px;border-bottom:1px solid var(--line)}
-.row:last-child{border-bottom:0}
-.row h3{font-size:1.5rem;font-weight:600;line-height:1.1}
-.row p{grid-column:2;color:var(--muted);font-size:.98rem}
-@media (max-width:860px){.approach-grid{grid-template-columns:1fr}}
-</style>
 <section class="sec" id="approach">
   <div class="wrap approach-grid">
     <div>
@@ -351,14 +222,6 @@ main,header,footer{position:relative;z-index:1}
   <i style="--t:76%;--h:10px;--b:4px;--o:.8;--s:10s;--c1:#ff5fa2;--c2:#8b6dff"></i>
 </div>
 
-<style>
-.cta-sec{padding:clamp(48px,7vw,96px) 0 clamp(72px,10vw,140px)}
-.cta-sec h2{font-size:clamp(3.2rem,10vw,9.5rem);line-height:.95;letter-spacing:-.05em;margin:20px 0 clamp(32px,4vw,52px)}
-.cta-sec h2 em{font-style:normal;background:var(--glow);-webkit-background-clip:text;background-clip:text;color:transparent}
-.cta-row{display:flex;gap:20px 32px;align-items:center;flex-wrap:wrap}
-.mail{font-size:clamp(1.1rem,2vw,1.5rem);font-weight:500;letter-spacing:-.02em;border-bottom:1px solid var(--saffron);padding-bottom:3px;transition:color .2s}
-.mail:hover{color:var(--saffron)}
-</style>
 <section class="cta-sec" id="contact">
   <div class="wrap">
     <span class="mono">Start a conversation</span>
@@ -366,46 +229,12 @@ main,header,footer{position:relative;z-index:1}
     <div class="cta-row">
       <a class="pill" href="mailto:hello@keshavasolutions.com">Email us <i aria-hidden="true">&rarr;</i></a>
       <a class="mail" href="mailto:hello@keshavasolutions.com">hello@keshavasolutions.com</a>
+      <a class="mail" href="tel:+919938906602">+91 99389 06602</a>
     </div>
   </div>
 </section>
 </main>
-<main id="svc-view" hidden></main>
-<style>
-.svc .go{display:inline-block;margin-top:16px;color:var(--saffron);font-weight:600;font-size:.88rem}
-.svc{cursor:pointer}
-a.svc:hover h3{color:var(--saffron)}
-.svc h3{transition:color .25s}
-.term .warn{color:var(--rose)}
-.crumb{display:inline-flex;gap:8px;align-items:center;font-size:.9rem;color:var(--muted);margin-bottom:28px;transition:color .2s}
-.crumb:hover{color:var(--saffron)}
-.sv-hero{padding:clamp(40px,6vw,88px) 0 clamp(48px,6vw,96px)}
-.sv-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
-.sv-hero h1{font-size:clamp(2.4rem,4.8vw,5rem);line-height:1.02}
-.sv-hero .intro{font-size:clamp(1.05rem,1.5vw,1.3rem);color:var(--muted);max-width:32em;margin:clamp(22px,3vw,36px) 0 clamp(26px,3.4vw,40px)}
-.sv-hero .cta{display:flex;gap:12px;flex-wrap:wrap}
-.sv-sec{padding:clamp(48px,7vw,104px) 0;border-top:1px solid var(--line)}
-.cards.four{grid-template-columns:repeat(4,1fr)}
-.cards.four .svc{min-height:220px}
-@media (max-width:1100px){.cards.four{grid-template-columns:1fr 1fr}}
-@media (max-width:620px){.cards.four{grid-template-columns:1fr}}
-.cta-sec.sv h2{font-size:clamp(2.6rem,7.5vw,7rem)}
-@media (max-width:900px){.sv-grid{grid-template-columns:1fr}}
-</style>
 
-<style>
-.foot{border-top:1px solid var(--line);background:rgba(5,5,8,.88);padding:56px 0 28px}
-.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;padding-bottom:40px}
-.foot h4{font-family:var(--mono);font-weight:400;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
-.foot ul{list-style:none;padding:0;display:grid;gap:8px}
-.foot li a{font-size:.95rem;color:#c9cadc;transition:color .2s}
-.foot li a:hover{color:var(--saffron)}
-.foot .base{border-top:1px solid var(--line);padding-top:22px;color:var(--muted);font-size:.82rem}
-@media (max-width:760px){.foot-grid{grid-template-columns:1fr 1fr}.foot-grid>div:first-child{grid-column:1/-1}}
-.float{position:fixed;right:20px;bottom:20px;z-index:6;display:inline-flex;align-items:center;gap:10px;padding:8px 20px 8px 10px;border-radius:999px;background:rgba(10,10,16,.9);border:1px solid rgba(255,164,59,.5);box-shadow:0 0 28px rgba(255,95,162,.25);font-weight:600;font-size:.9rem;backdrop-filter:blur(8px);transition:box-shadow .3s}
-.float:hover{box-shadow:0 0 36px rgba(255,164,59,.45)}
-.float svg{width:24px;height:24px}
-</style>
 <footer class="foot">
   <div class="wrap">
     <div class="foot-grid">
@@ -413,258 +242,16 @@ a.svc:hover h3{color:var(--saffron)}
         <a class="brand" href="#top" aria-label="Back to top"><svg aria-hidden="true"><use href="#k-mark"/></svg><b>Keshava <span>Solutions</span></b></a>
         <p class="mono" style="margin-top:18px">IT services, consulting<br>and products</p>
       </div>
-      <div><h4>Services</h4><ul><li><a href="#svc-aws">AWS</a></li><li><a href="#svc-azure">Azure</a></li><li><a href="#svc-kubernetes">Kubernetes</a></li><li><a href="#svc-devops">DevOps &amp; CI/CD</a></li><li><a href="#svc-cybersecurity">Cybersecurity</a></li><li><a href="#services">All services</a></li></ul></div>
+      <div><h4>Services</h4><ul><li><a href="services/aws.html">AWS</a></li><li><a href="services/azure.html">Azure</a></li><li><a href="services/kubernetes.html">Kubernetes</a></li><li><a href="services/devops.html">DevOps &amp; CI/CD</a></li><li><a href="services/cybersecurity.html">Cybersecurity</a></li><li><a href="#services">All services</a></li></ul></div>
       <div><h4>Products</h4><ul><li><a href="#products">Ratevya</a></li><li><a href="#products">Nirikhshan</a></li></ul></div>
-      <div><h4>Company</h4><ul><li><a href="#approach">Approach</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="tel:+919938906602">+91 99389 06602</a></li><li><a href="mailto:hello@keshavasolutions.com">hello@keshavasolutions.com</a></li><li><a href="#approach">Approach</a></li></ul></div>
     </div>
-    <p class="base">&copy; 2026 Keshava Solutions. Contact address and product copy are placeholders.</p>
+    <p class="base">&copy; 2026 Keshava Solutions. Contact details and copy are draft.</p>
   </div>
 </footer>
 <a class="float" href="#contact"><svg aria-hidden="true"><use href="#k-mark"/></svg>Talk to us</a>
 
-<script>
-(function(){
-  var c=document.getElementById('dots'),g=c.getContext('2d');
-  var W,H,dpr,gap=32,mx=-9999,my=-9999,tx=-9999,ty=-9999;
-  var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function size(){
-    dpr=Math.min(window.devicePixelRatio||1,2);W=innerWidth;H=innerHeight;
-    c.width=W*dpr;c.height=H*dpr;g.setTransform(dpr,0,0,dpr,0,0);
-    if(still)frame(0);
-  }
-  function frame(t){
-    mx+=(tx-mx)*.14;my+=(ty-my)*.14;
-    g.clearRect(0,0,W,H);
-    var R=160;
-    for(var y=gap/2;y<H+gap;y+=gap){
-      for(var x=gap/2;x<W+gap;x+=gap){
-        var v=Math.sin(x*.009+t*.0006)+Math.sin(y*.012-t*.0008)+Math.sin((x+y)*.006+t*.0004);
-        var n=(v+3)/6,r=.6+n*1.2,a=.08+n*.3;
-        var dx=x-mx,dy=y-my,d=Math.sqrt(dx*dx+dy*dy);
-        if(d<R){
-          var k=1-d/R;k*=k;
-          r+=k*2.8;a=Math.min(.95,a+k*.65);
-          g.fillStyle='rgba(255,164,59,'+a.toFixed(3)+')';
-        }else{
-          g.fillStyle='rgba(170,182,255,'+a.toFixed(3)+')';
-        }
-        g.beginPath();g.arc(x,y,r,0,6.2832);g.fill();
-      }
-    }
-    if(!still)requestAnimationFrame(frame);
-  }
-  addEventListener('resize',size);
-  addEventListener('pointermove',function(e){tx=e.clientX;ty=e.clientY;if(mx<-999){mx=tx;my=ty;}},{passive:true});
-  size();
-  if(!still)requestAnimationFrame(frame);
-})();
-</script>
-<script>
-/* DevOps terminal + API hub + API log. All values are illustrative. */
-(function(){
-  var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  /* Terminal */
-  var term=document.getElementById('term');
-  var lines=[
-    ['$ git push origin main','dim'],
-    ['\u2713 build passed in 38s','ok'],
-    ['\u2713 214 tests passed','ok'],
-    ['\u2192 deploying to production','dim'],
-    ['\u2713 live \u00b7 v2.4.1 \u00b7 0 errors','ok']
-  ];
-  function row(l){var d=document.createElement('div');d.className=l[1];d.textContent=l[0];return d;}
-  if(still){lines.forEach(function(l){term.appendChild(row(l));});}
-  else{
-    var li=0;
-    (function next(){
-      if(li===0)term.textContent='';
-      var l=lines[li],full=l[0],i=0,d=document.createElement('div');
-      d.className=l[1];term.appendChild(d);
-      var caret=document.createElement('span');caret.className='caret';
-      (function type(){
-        d.textContent=full.slice(0,i);d.appendChild(caret);
-        if(i++<full.length){setTimeout(type,l[1]==='dim'?38:20);}
-        else{
-          caret.remove();li=(li+1)%lines.length;
-          setTimeout(next,li===0?3200:900);
-        }
-      })();
-    })();
-  }
-
-  /* API log */
-  var log=document.getElementById('apilog');
-  var calls=[['GET','/v1/orders'],['POST','/v1/quotes'],['GET','/v1/customers'],['PUT','/v1/inventory/42'],['POST','/webhooks/payments'],['GET','/v1/reports/daily'],['POST','/auth/token']];
-  var codes=['200','200','201','204'];
-  function addCall(){
-    var c=calls[Math.floor(Math.random()*calls.length)];
-    var ms=12+Math.floor(Math.random()*70);
-    var code=c[0]==='POST'?'201':(c[0]==='PUT'?'204':'200');
-    var d=document.createElement('div');
-    var b=document.createElement('b');b.textContent=c[0]+' ';
-    var p=document.createTextNode(c[1]+'  ');
-    var s=document.createElement('span');s.textContent=code+' \u00b7 '+ms+' ms';
-    d.appendChild(b);d.appendChild(p);d.appendChild(s);
-    log.appendChild(d);
-    while(log.children.length>4)log.removeChild(log.firstChild);
-  }
-  for(var k=0;k<4;k++)addCall();
-  if(!still)setInterval(addCall,1400);
-
-  /* Hub */
-  var cv=document.getElementById('hub'),g=cv.getContext('2d');
-  var names=['CRM','ERP','Payments','Cloud','Data','Auth','Email','Analytics'];
-  var W,H,dpr,nodes=[],packets=[],rings=[],visible=true,last=0,spawnAt=0;
-  function layout(){
-    dpr=Math.min(window.devicePixelRatio||1,2);
-    W=cv.clientWidth;H=cv.clientHeight;
-    cv.width=W*dpr;cv.height=H*dpr;g.setTransform(dpr,0,0,dpr,0,0);
-    var cx=W/2,cy=H/2,rx=W*.36,ry=H*.36;
-    nodes=names.map(function(n,i){
-      var a=Math.PI*2*i/names.length-Math.PI/2;
-      return {n:n,x:cx+Math.cos(a)*rx,y:cy+Math.sin(a)*ry};
-    });
-    g.font='500 12px Onest, system-ui, sans-serif';
-    nodes.forEach(function(n){n.w=g.measureText(n.n).width+24;});
-    if(still)draw(0);
-  }
-  function rr(x,y,w,h,r){g.beginPath();g.moveTo(x+r,y);g.arcTo(x+w,y,x+w,y+h,r);g.arcTo(x+w,y+h,x,y+h,r);g.arcTo(x,y+h,x,y,r);g.arcTo(x,y,x+w,y,r);g.closePath();}
-  function mark(cx,cy){
-    var k=.9,ox=cx-18,oy=cy-18,gr=g.createLinearGradient(ox,oy,ox+36,oy+36);
-    gr.addColorStop(0,'#ffb347');gr.addColorStop(.55,'#ff5fa2');gr.addColorStop(1,'#8b6dff');
-    rr(ox,oy,36,36,10);g.fillStyle=gr;g.fill();
-    g.strokeStyle='#0a0a10';g.lineWidth=3.6;g.lineCap='round';g.lineJoin='round';
-    g.beginPath();g.moveTo(ox+14*k,oy+9*k);g.lineTo(ox+14*k,oy+31*k);g.stroke();
-    g.beginPath();g.moveTo(ox+28*k,oy+9*k);g.lineTo(ox+14.5*k,oy+21.5*k);g.lineTo(ox+28*k,oy+31*k);g.stroke();
-  }
-  function draw(t){
-    var cx=W/2,cy=H/2;
-    g.clearRect(0,0,W,H);
-    nodes.forEach(function(n){
-      g.strokeStyle='rgba(255,255,255,.12)';g.lineWidth=1;
-      g.beginPath();g.moveTo(cx,cy);g.lineTo(n.x,n.y);g.stroke();
-    });
-    rings.forEach(function(r){
-      g.strokeStyle='rgba(255,164,59,'+(.5*(1-r.p)).toFixed(3)+')';g.lineWidth=1.5;
-      g.beginPath();g.arc(cx,cy,34+r.p*70,0,6.2832);g.stroke();
-    });
-    packets.forEach(function(p){
-      var n=nodes[p.i];
-      for(var j=0;j<5;j++){
-        var q=Math.max(0,Math.min(1,p.dir>0?p.p-j*.03:p.p+j*.03));
-        var x=p.dir>0?cx+(n.x-cx)*q:n.x+(cx-n.x)*q;
-        var y=p.dir>0?cy+(n.y-cy)*q:n.y+(cy-n.y)*q;
-        g.fillStyle=(p.c==0?'rgba(255,164,59,':'rgba(255,95,162,')+(1-j*.2).toFixed(2)+')';
-        g.beginPath();g.arc(x,y,3.2-j*.4,0,6.2832);g.fill();
-      }
-    });
-    nodes.forEach(function(n){
-      rr(n.x-n.w/2,n.y-14,n.w,28,14);
-      g.fillStyle='#0a0a10';g.fill();
-      g.strokeStyle='rgba(255,255,255,.22)';g.stroke();
-      g.fillStyle='#d6d7e6';g.font='500 12px Onest, system-ui, sans-serif';
-      g.textAlign='center';g.textBaseline='middle';g.fillText(n.n,n.x,n.y+.5);
-    });
-    g.beginPath();g.arc(cx,cy,34,0,6.2832);g.fillStyle='#0a0a10';g.fill();
-    g.strokeStyle='rgba(255,164,59,.75)';g.lineWidth=1.5;g.stroke();
-    mark(cx,cy);
-  }
-  function loop(t){
-    if(visible){
-      var dt=Math.min(.05,(t-last)/1000||0);last=t;
-      if(t>spawnAt){
-        packets.push({i:Math.floor(Math.random()*nodes.length),p:0,dir:Math.random()<.5?1:-1,c:Math.random()<.6?0:1,v:.35+Math.random()*.3});
-        spawnAt=t+260;
-      }
-      packets.forEach(function(p){p.p+=p.v*dt;});
-      packets=packets.filter(function(p){return p.p<1.1;});
-      rings.forEach(function(r){r.p+=dt/2.6;});
-      rings=rings.filter(function(r){return r.p<1;});
-      if(!rings.length||rings[rings.length-1].p>.5)rings.push({p:0});
-      draw(t);
-    }
-    requestAnimationFrame(loop);
-  }
-  addEventListener('resize',layout);
-  if('IntersectionObserver' in window){new IntersectionObserver(function(e){visible=e[0].isIntersecting;}).observe(cv);}
-  layout();
-  if(!still)requestAnimationFrame(loop);
-})();
-</script>
-<script>
-/* Service pages: hash routes like #svc-aws. Content is illustrative draft copy. */
-(function(){
-  var DATA={"aws": {"k": "aws", "title": "AWS", "sub": "Build, move and run on Amazon Web Services.", "intro": "We design and operate workloads on AWS, from a first landing zone to production systems with autoscaling, monitoring and backups.", "home": "Architecture, migration, serverless and operations on Amazon Web Services.", "items": [["Landing zone and accounts", "A multi-account structure, networking and access set up the right way from day one."], ["Compute and containers", "EC2, ECS, EKS and Lambda matched to the workload, not the trend."], ["Data and storage", "S3, RDS and DynamoDB with backups, encryption and lifecycle rules."], ["Operations", "CloudWatch alerts, patching and cost reviews so production stays healthy."]], "out": [["Secure by default", "Least-privilege access, encryption and audit logs from the start."], ["Repeatable environments", "Everything defined in code, so staging and production match."], ["Lower spend", "Right-sized instances, savings plans and clean-up of idle resources."]], "tools": ["EC2", "ECS", "EKS", "Lambda", "S3", "RDS", "CloudWatch", "IAM", "Terraform"], "term": [["$ aws sts get-caller-identity", "dim"], ["✓ account verified", "ok"], ["$ aws ecs update-service --cluster prod", "dim"], ["→ rolling deployment started", "dim"], ["✓ service stable · 3/3 tasks healthy", "ok"]], "rel": ["kubernetes", "terraform", "cybersecurity"]}, "azure": {"k": "azure", "title": "Azure", "sub": "Microsoft Azure, set up for how your business works.", "intro": "We build and run solutions on Azure, with special care for identity, hybrid setups and the Microsoft tools your teams already use.", "home": "Cloud solutions, identity and hybrid setups on Microsoft Azure.", "items": [["Subscriptions and governance", "Management groups, policies and budgets that keep teams organised and spend visible."], ["App hosting", "App Service, Functions and AKS chosen to fit each application."], ["Identity and access", "Entra ID, conditional access and role-based permissions done properly."], ["Hybrid and migration", "Bring on-premises servers and databases to Azure in safe, planned steps."]], "out": [["One place for identity", "Single sign-on and clear access rules across your tools."], ["Smooth migration", "Cutovers planned around your business hours."], ["Governed growth", "Policies that scale with every new team and project."]], "tools": ["AKS", "App Service", "Functions", "Entra ID", "Azure DevOps", "Bicep", "Terraform", "Monitor"], "term": [["$ az account show", "dim"], ["✓ subscription active", "ok"], ["$ az aks create --name prod-aks", "dim"], ["→ provisioning cluster", "dim"], ["✓ cluster ready", "ok"]], "rel": ["aws", "devops", "cybersecurity"]}, "gcp": {"k": "gcp", "title": "Google Cloud", "sub": "Data-friendly infrastructure on Google Cloud.", "intro": "We design, deploy and operate applications on Google Cloud, using managed services to cut the amount of infrastructure you maintain.", "home": "Managed services, containers and data platforms on Google Cloud.", "items": [["Cloud Run and GKE", "Run containers with less operational work, on serverless or Kubernetes."], ["Data platforms", "BigQuery, Pub/Sub and storage designed for growth and clear reporting."], ["Networking and security", "VPCs, IAM and secrets management set up with least privilege."], ["Cost and reliability", "Quotas, budgets and uptime targets reviewed on a regular schedule."]], "out": [["Less to maintain", "Managed services replace servers you would otherwise patch."], ["Ready for data", "A pipeline foundation for analytics and AI later."], ["Clear costs", "Labels and budgets that tie spend to teams and products."]], "tools": ["Cloud Run", "GKE", "BigQuery", "Pub/Sub", "Cloud Build", "Terraform", "IAM"], "term": [["$ gcloud config list project", "dim"], ["✓ project set", "ok"], ["$ gcloud run deploy api --region asia-south1", "dim"], ["→ building and deploying", "dim"], ["✓ revision serving 100% of traffic", "ok"]], "rel": ["kubernetes", "azure", "ai"]}, "kubernetes": {"k": "kubernetes", "title": "Kubernetes", "sub": "Run containers reliably at any scale.", "intro": "We containerise applications and run them on Kubernetes, so releases are repeatable, scaling is automatic and recovery from failures is fast.", "home": "Containers, clusters and releases that scale and recover on their own.", "items": [["Containerisation", "Package applications with Docker so they run the same everywhere."], ["Cluster design", "EKS, AKS, GKE or self-managed clusters sized and secured for your needs."], ["Deployments", "Helm charts, GitOps and rolling updates with automatic rollback."], ["Scaling and resilience", "Autoscaling, health checks and resource limits that keep services up."]], "out": [["Releases without downtime", "Rolling updates that users never notice."], ["Self-healing services", "Failed containers restart on their own, before anyone is paged."], ["Portable workloads", "Move between clouds without rewriting applications."]], "tools": ["Kubernetes", "Docker", "Helm", "Argo CD", "Kustomize", "Prometheus", "Grafana"], "term": [["$ kubectl apply -f deploy.yaml", "dim"], ["✓ deployment configured", "ok"], ["$ kubectl rollout status deploy/api", "dim"], ["→ waiting for 3 replicas", "dim"], ["✓ successfully rolled out", "ok"]], "rel": ["devops", "monitoring", "aws"]}, "docker": {"k": "docker", "title": "Docker &amp; containers", "sub": "Package once, run the same everywhere.", "intro": "We containerise your applications so builds are consistent, deployments are simple and every environment behaves the same way.", "home": "Containerize applications for consistent builds and easy deployment.", "items": [["Containerisation", "Turn applications and their dependencies into small, secure images."], ["Image pipelines", "Automated builds, scanning and tagging pushed to your registry."], ["Local to production", "Compose setups for development that match what runs in production."], ["Optimisation and security", "Smaller images, non-root users and patched base layers."]], "out": [["Same result everywhere", "Development, test and production run identical images."], ["Faster onboarding", "New developers start the whole stack with one command."], ["Simpler deployments", "Ship an image instead of a long list of server steps."]], "tools": ["Docker", "Docker Compose", "Buildx", "Trivy", "GitHub Container Registry", "Amazon ECR"], "term": [["$ docker build -t api:2.4.1 .", "dim"], ["✓ image built · 148 MB", "ok"], ["$ docker scan api:2.4.1", "dim"], ["✓ 0 critical vulnerabilities", "ok"], ["✓ pushed to registry", "ok"]], "rel": ["kubernetes", "devops", "cybersecurity"]}, "devops": {"k": "devops", "title": "DevOps &amp; CI/CD", "sub": "Ship faster, with fewer surprises.", "intro": "We build the pipelines, environments and habits that let your team release small changes often, with confidence.", "home": "Automated pipelines and environments for faster, safer releases.", "items": [["CI/CD pipelines", "Build, test and deploy automatically on every change."], ["Environments", "Consistent development, staging and production setups created from code."], ["Release strategy", "Blue-green and canary releases with one-click rollback."], ["Developer workflow", "Branching, code review and checks that keep quality high without slowing people down."]], "out": [["Frequent releases", "Ship small changes daily instead of large ones monthly."], ["Fewer failures", "Automated tests and checks catch problems before production."], ["Fast recovery", "Rollbacks in minutes when something does go wrong."]], "tools": ["GitHub Actions", "GitLab CI", "Jenkins", "Argo CD", "Docker", "Terraform", "SonarQube"], "term": [["$ git push origin main", "dim"], ["✓ build passed in 38s", "ok"], ["✓ 214 tests passed", "ok"], ["→ deploying to production", "dim"], ["✓ live · v2.4.1 · 0 errors", "ok"]], "rel": ["kubernetes", "qa", "monitoring"]}, "terraform": {"k": "terraform", "title": "Terraform &amp; infrastructure as code", "sub": "Infrastructure you can review, version and repeat.", "intro": "We describe your infrastructure in code, so every environment is created the same way and every change is reviewed like software.", "home": "Infrastructure defined in code, so environments are repeatable and reviewable.", "items": [["Module design", "Reusable building blocks for networks, clusters and databases."], ["State and workflows", "Remote state, locking and plan-and-apply pipelines your team can trust."], ["Drift and compliance", "Detect manual changes and bring environments back to the approved setup."], ["Multi-cloud", "One approach across AWS, Azure and Google Cloud."]], "out": [["Identical environments", "Development, staging and production built from the same code."], ["Safer changes", "Every change reviewed in a pull request before it runs."], ["Faster setup", "New environments in minutes, not weeks."]], "tools": ["Terraform", "OpenTofu", "Ansible", "Pulumi", "Bicep", "GitHub Actions"], "term": [["$ terraform plan", "dim"], ["→ 8 to add, 0 to change, 0 to destroy", "dim"], ["$ terraform apply", "dim"], ["✓ apply complete · 8 added", "ok"], ["✓ state saved and locked", "ok"]], "rel": ["devops", "azure", "aws"]}, "monitoring": {"k": "monitoring", "title": "Monitoring &amp; observability", "sub": "See what your systems are doing, as it happens.", "intro": "We set up the metrics, logs and alerts that tell you something is wrong before your customers do, and help your team find the cause quickly.", "home": "Metrics, logs and alerts that show problems before customers feel them.", "items": [["Metrics and dashboards", "Clear views of health, traffic and performance for every service."], ["Logging and tracing", "Search logs and follow a request across services to find root causes."], ["Alerting", "Meaningful alerts routed to the right person, without the noise."], ["SLOs and reporting", "Agree on reliability targets and report against them."]], "out": [["Fewer surprises", "You hear about problems before your customers do."], ["Faster fixes", "Cut the time from alert to root cause."], ["Calm on-call", "Alerts that matter, with runbooks that help."]], "tools": ["Prometheus", "Grafana", "OpenTelemetry", "ELK", "Datadog", "CloudWatch", "PagerDuty"], "term": [["$ monitor status --env production", "dim"], ["✓ 18 services reporting", "ok"], ["! p95 latency up 18% on /checkout", "warn"], ["→ alert sent to on-call", "dim"], ["✓ resolved · back to baseline", "ok"]], "rel": ["kubernetes", "devops", "aws"]}, "cybersecurity": {"k": "cybersecurity", "title": "Cybersecurity", "sub": "Protect your systems, data and customers.", "intro": "We find weaknesses before attackers do and build security into how you develop, deploy and operate.", "home": "Security reviews, hardening and monitoring for systems and data.", "items": [["Security assessment", "Reviews of applications, infrastructure and access to find real risks."], ["Penetration and vulnerability testing", "Controlled testing with a prioritised list of fixes."], ["Secure delivery", "Dependency scanning, secrets management and checks inside your pipeline."], ["Monitoring and response", "Alerting, logging and a clear plan for the day something happens."]], "out": [["Known risks, ranked", "A short list of what to fix first, and why."], ["Security in the pipeline", "Issues caught at commit time, not after release."], ["Ready to respond", "A tested incident plan your team understands."]], "tools": ["OWASP", "SAST and DAST", "IAM", "Vault", "SIEM", "WAF", "Trivy"], "term": [["$ scan --target staging --depth full", "dim"], ["✓ 214 endpoints checked", "ok"], ["! 3 findings · 1 high", "warn"], ["→ opening fix tickets", "dim"], ["✓ re-scan clean", "ok"]], "rel": ["devops", "aws", "api"]}, "api": {"k": "api", "title": "API &amp; system integration", "sub": "Connect every system your business relies on.", "intro": "We design and build the APIs, webhooks and data flows that connect your CRM, ERP, payments and partner systems, so information moves without manual work.", "home": "APIs, webhooks and data flows that connect your business systems.", "items": [["API design", "Clear, versioned REST and GraphQL APIs with documentation developers enjoy."], ["Third-party integration", "CRM, ERP, payment, shipping and messaging platforms wired in reliably."], ["Event-driven flows", "Webhooks and queues that retry, log and recover on their own."], ["Gateway and security", "Authentication, rate limits and monitoring in front of every endpoint."]], "out": [["No more copy-paste", "Data flows between systems automatically."], ["Reliable under load", "Retries and queues keep integrations running through spikes."], ["Clear visibility", "Logs and dashboards show every call and every failure."]], "tools": ["REST", "GraphQL", "Webhooks", "OpenAPI", "Kafka", "RabbitMQ", "OAuth 2.0", "API gateways"], "term": [["$ curl -s api.example.com/v1/orders", "dim"], ["✓ 200 OK · 41 ms", "ok"], ["$ curl -X POST /webhooks/payments", "dim"], ["✓ 201 Created", "ok"], ["✓ contract tests passed", "ok"]], "rel": ["devops", "cybersecurity", "ai"]}, "qa": {"k": "qa", "title": "QA &amp; test automation", "sub": "Find problems before your users do.", "intro": "We build automated test suites and release checks that run on every change, so quality is measured, not hoped for.", "home": "Automated testing and release checks that catch problems early.", "items": [["Test strategy", "Decide what to test, at which level, and what to automate first."], ["Automated testing", "Unit, API and end-to-end tests that run in your pipeline."], ["Performance testing", "Load and stress tests that show how systems behave under pressure."], ["Release gates", "Clear pass and fail criteria before anything reaches production."]], "out": [["Confidence to release", "A green pipeline you can trust."], ["Faster feedback", "Results in minutes, right on the pull request."], ["Fewer bugs in production", "Regressions caught long before customers see them."]], "tools": ["Playwright", "Cypress", "Selenium", "Jest", "k6", "Postman", "JMeter"], "term": [["$ npm test -- --ci", "dim"], ["✓ 1,240 unit tests passed", "ok"], ["$ e2e run --browsers chrome,firefox", "dim"], ["✓ 86 flows passed", "ok"], ["✓ release gate: green", "ok"]], "rel": ["devops", "api", "monitoring"]}, "ai": {"k": "ai", "title": "AI &amp; automation", "sub": "Remove repetitive work from your team.", "intro": "We find the tasks that eat your team’s time and automate them, using workflow tools and practical AI where it genuinely helps.", "home": "Workflow automation and practical AI that remove repetitive work.", "items": [["Process discovery", "Map your workflows and pick the ones worth automating first."], ["Workflow automation", "Connect tools and trigger actions without manual hand-offs."], ["AI assistants", "Search, summarise and answer questions over your own documents and data."], ["Human in the loop", "Review steps and audit trails so people stay in control."]], "out": [["Hours back every week", "Routine work handled automatically."], ["Consistent results", "The same steps, done the same way, every time."], ["Control and traceability", "Every automated action logged and reviewable."]], "tools": ["Python", "LLM APIs", "n8n", "Airflow", "Vector search", "Webhooks"], "term": [["$ agent run triage --inbox support", "dim"], ["→ reading 120 new tickets", "dim"], ["✓ 94 routed automatically", "ok"], ["→ 26 sent to a person", "dim"], ["✓ review queue ready", "ok"]], "rel": ["api", "devops", "cybersecurity"]}};
-  var still=matchMedia('(prefers-reduced-motion: reduce)').matches,tok=0;
-  var home=document.getElementById('top'),view=document.getElementById('svc-view'),baseTitle=document.title;
-  function stopTerm(){tok++;}
-  function runTerm(el,lines){
-    var my=++tok;el.textContent='';
-    function mk(l){var d=document.createElement('div');d.className=l[1]||'';return d;}
-    if(still){lines.forEach(function(l){var d=mk(l);d.textContent=l[0];el.appendChild(d);});return;}
-    var li=0;
-    (function next(){
-      if(my!==tok)return;
-      if(li===0)el.textContent='';
-      var l=lines[li],d=mk(l),i=0,caret=document.createElement('span');
-      caret.className='caret';el.appendChild(d);
-      (function type(){
-        if(my!==tok)return;
-        d.textContent=l[0].slice(0,i);d.appendChild(caret);
-        if(i++<l[0].length){setTimeout(type,l[1]==='dim'?36:20);}
-        else{caret.remove();li=(li+1)%lines.length;setTimeout(next,li===0?3200:850);}
-      })();
-    })();
-  }
-  function card(k,label){
-    var d=DATA[k];
-    return '<a class="svc" href="#svc-'+k+'"><span class="mono">'+label+'</span><div><h3>'+d.title+'</h3><p>'+d.home+'</p><span class="go">View service &rarr;</span></div></a>';
-  }
-  function render(k){
-    var d=DATA[k],i;
-    var items='',outs='',tools='',rel='';
-    for(i=0;i<d.items.length;i++)items+='<article class="svc"><span class="mono">0'+(i+1)+'</span><div><h3>'+d.items[i][0]+'</h3><p>'+d.items[i][1]+'</p></div></article>';
-    for(i=0;i<d.out.length;i++)outs+='<div class="row"><span class="mono">0'+(i+1)+'</span><h3>'+d.out[i][0]+'</h3><p>'+d.out[i][1]+'</p></div>';
-    for(i=0;i<d.tools.length;i++)tools+='<span>'+d.tools[i]+'</span>';
-    for(i=0;i<d.rel.length;i++)rel+=card(d.rel[i],'Related');
-    view.innerHTML=
-      '<section class="sv-hero"><div class="wrap">'+
-        '<a class="crumb" href="#services">&larr; All services</a>'+
-        '<div class="sv-grid"><div>'+
-          '<h1><b>'+d.title+'</b>'+d.sub+'</h1>'+
-          '<p class="intro">'+d.intro+'</p>'+
-          '<div class="cta"><a class="pill" href="mailto:hello@keshavasolutions.com">Talk to us <i aria-hidden="true">&rarr;</i></a><a class="pill line" href="#services">All services</a></div>'+
-        '</div>'+
-        '<div class="panel"><div class="panel-head"><h3>In practice</h3><span class="mono live">Illustrative</span></div><div class="term" id="svterm" aria-label="Example terminal session"></div></div></div>'+
-      '</div></section>'+
-      '<section class="sv-sec"><div class="wrap"><div class="sec-head"><h2><b>What we do.</b>Four areas we cover.</h2></div><div class="cards four">'+items+'</div></div></section>'+
-      '<section class="sv-sec"><div class="wrap approach-grid"><div><h2><b>What you get.</b>Results you can measure.</h2></div><div class="rows">'+outs+'</div></div></section>'+
-      '<section class="sv-sec"><div class="wrap"><div class="sec-head"><h2><b>Tools we use.</b>Matched to your stack.</h2></div><div class="stack" style="margin-top:0">'+tools+'</div></div></section>'+
-      '<section class="sv-sec"><div class="wrap"><div class="sec-head"><h2><b>More services.</b>Often used alongside.</h2><a class="pill line" href="#services">See all</a></div><div class="cards">'+rel+'</div></div></section>'+
-      '<section class="cta-sec sv" style="border-top:1px solid var(--line)"><div class="wrap"><span class="mono">Start a conversation</span><h2><b>Talk to us about</b><em>'+d.title+'.</em></h2><div class="cta-row"><a class="pill" href="mailto:hello@keshavasolutions.com">Email us <i aria-hidden="true">&rarr;</i></a><a class="mail" href="mailto:hello@keshavasolutions.com">hello@keshavasolutions.com</a></div><p class="mono note">Service descriptions are draft copy.</p></div></section>';
-    runTerm(document.getElementById('svterm'),d.term);
-    document.title=d.title.replace(/&amp;/g,'&')+' | Keshava Solutions';
-  }
-  var first=true;
-  function route(){
-    var h='';
-    try{h=decodeURIComponent(location.hash.slice(1));}catch(e){}
-    stopTerm();
-    if(h.indexOf('svc-')===0&&DATA[h.slice(4)]){
-      render(h.slice(4));home.hidden=true;view.hidden=false;window.scrollTo(0,0);
-    }else{
-      var was=home.hidden;
-      view.hidden=true;view.innerHTML='';home.hidden=false;document.title=baseTitle;
-      var el=h&&document.getElementById(h);
-      if(el&&(was||!first))requestAnimationFrame(function(){el.scrollIntoView();});
-      else if(was)window.scrollTo(0,0);
-    }
-    first=false;
-  }
-  addEventListener('hashchange',route);
-  route();
-})();
-</script>
+<script src="assets/js/background.js" defer></script>
+<script src="assets/js/home.js" defer></script>
 </body>
 </html>

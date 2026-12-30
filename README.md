@@ -1,11 +1,73 @@
 # Keshava Solutions website
 
-Single-page company site for Keshava Solutions (IT services, consulting and products: Ratevya and Nirikhshan).
+Static company website for Keshava Solutions: IT services, consulting and the products Ratevya and Nirikhshan.
+Plain HTML, CSS and JavaScript. No framework and no build step is needed to deploy.
 
-- `index.html`: the whole site (HTML, CSS and JavaScript in one file, no build step).
-- Home page plus one page per service, routed by URL hash, for example `#svc-aws`, `#svc-kubernetes`, `#svc-devops`.
-- Animated dotted background, CI/CD pipeline and API integration animations. Respects `prefers-reduced-motion`.
+## Structure
 
-Open `index.html` in a browser to view it, or host it on any static host.
+```
+index.html              home page
+services/*.html         one real page per service (AWS, Azure, Google Cloud, Kubernetes, Docker,
+                        DevOps, Terraform, Monitoring, Cybersecurity, API, QA, AI)
+404.html                not-found page
+assets/css/styles.css   all styles
+assets/js/              background.js (dotted background), home.js (pipeline and API animations),
+                        service.js (terminal on service pages)
+assets/favicon.svg, assets/og.png   icon and social share image
+sitemap.xml, robots.txt search engine files
+data/services.json      text for every service page and home card
+templates/home_main.html  home page body
+tools/build.py          regenerates index.html, services/*.html, 404.html, sitemap.xml, robots.txt
+tools/og.html           source of assets/og.png
+.github/workflows/pages.yml  deploys to GitHub Pages on every push to main
+```
 
-Draft content: product descriptions, service descriptions and the contact email are placeholders.
+## Deploy
+
+### GitHub Pages (workflow included)
+1. In the repository go to **Settings > Pages** and set **Source** to **GitHub Actions**.
+2. Push to `main`. The workflow publishes the site and shows its address in the **Actions** tab.
+3. For a custom domain, add it under **Settings > Pages**, create the DNS record GitHub asks for, then rebuild with your address (see below).
+
+### Any other static host (Netlify, Vercel, Cloudflare Pages, S3, a normal web server)
+Publish the repository root. There is no build command and the output directory is `.`.
+All links are relative, so the site also works from a sub-folder.
+
+## Change content
+
+Edit `data/services.json` (service pages and cards) or `templates/home_main.html` (home page), then run:
+
+```
+python3 tools/build.py
+```
+
+Commit the regenerated files. Python 3 is the only requirement.
+
+Settings (environment variables, all optional):
+
+| Variable | Default | What it does |
+|---|---|---|
+| `SITE_URL` | the GitHub Pages address | Public address used in canonical links, sitemap and social tags. Set it to your real domain. |
+| `CONTACT_EMAIL` | `hello@keshavasolutions.com` | Email shown on the site. |
+| `CONTACT_PHONE` | `+91 99389 06602` | Phone number shown on the site. |
+| `SHOW_DRAFT_NOTES` | `1` | `0` hides the "draft copy" notes. |
+
+Example for launch:
+
+```
+SITE_URL=https://www.example.com CONTACT_EMAIL=you@example.com SHOW_DRAFT_NOTES=0 python3 tools/build.py
+```
+
+## Before launch checklist
+
+- [ ] Confirm the email address and phone number.
+- [ ] Replace the draft descriptions for Ratevya, Nirikhshan and each service with final text.
+- [ ] Set `SITE_URL` to the real address and rebuild.
+- [ ] Rebuild with `SHOW_DRAFT_NOTES=0` once the copy is final.
+- [ ] Check the site on a phone and with `prefers-reduced-motion` turned on.
+
+## Notes
+
+- The dotted background and animations pause for visitors who ask their device to reduce motion.
+- Fonts (Onest, JetBrains Mono) load from Google Fonts. If you need the site to work without third-party requests, self-host the fonts.
+- The terminal and API log animations are illustrative examples, not live data.

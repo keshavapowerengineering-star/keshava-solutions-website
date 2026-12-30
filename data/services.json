@@ -1,0 +1,903 @@
+[
+ {
+  "k": "aws",
+  "title": "AWS",
+  "sub": "Build, move and run on Amazon Web Services.",
+  "intro": "We design and operate workloads on AWS, from a first landing zone to production systems with autoscaling, monitoring and backups.",
+  "home": "Architecture, migration, serverless and operations on Amazon Web Services.",
+  "items": [
+   [
+    "Landing zone and accounts",
+    "A multi-account structure, networking and access set up the right way from day one."
+   ],
+   [
+    "Compute and containers",
+    "EC2, ECS, EKS and Lambda matched to the workload, not the trend."
+   ],
+   [
+    "Data and storage",
+    "S3, RDS and DynamoDB with backups, encryption and lifecycle rules."
+   ],
+   [
+    "Operations",
+    "CloudWatch alerts, patching and cost reviews so production stays healthy."
+   ]
+  ],
+  "out": [
+   [
+    "Secure by default",
+    "Least-privilege access, encryption and audit logs from the start."
+   ],
+   [
+    "Repeatable environments",
+    "Everything defined in code, so staging and production match."
+   ],
+   [
+    "Lower spend",
+    "Right-sized instances, savings plans and clean-up of idle resources."
+   ]
+  ],
+  "tools": [
+   "EC2",
+   "ECS",
+   "EKS",
+   "Lambda",
+   "S3",
+   "RDS",
+   "CloudWatch",
+   "IAM",
+   "Terraform"
+  ],
+  "term": [
+   [
+    "$ aws sts get-caller-identity",
+    "dim"
+   ],
+   [
+    "✓ account verified",
+    "ok"
+   ],
+   [
+    "$ aws ecs update-service --cluster prod",
+    "dim"
+   ],
+   [
+    "→ rolling deployment started",
+    "dim"
+   ],
+   [
+    "✓ service stable · 3/3 tasks healthy",
+    "ok"
+   ]
+  ],
+  "rel": [
+   "kubernetes",
+   "terraform",
+   "cybersecurity"
+  ]
+ },
+ {
+  "k": "azure",
+  "title": "Azure",
+  "sub": "Microsoft Azure, set up for how your business works.",
+  "intro": "We build and run solutions on Azure, with special care for identity, hybrid setups and the Microsoft tools your teams already use.",
+  "home": "Cloud solutions, identity and hybrid setups on Microsoft Azure.",
+  "items": [
+   [
+    "Subscriptions and governance",
+    "Management groups, policies and budgets that keep teams organised and spend visible."
+   ],
+   [
+    "App hosting",
+    "App Service, Functions and AKS chosen to fit each application."
+   ],
+   [
+    "Identity and access",
+    "Entra ID, conditional access and role-based permissions done properly."
+   ],
+   [
+    "Hybrid and migration",
+    "Bring on-premises servers and databases to Azure in safe, planned steps."
+   ]
+  ],
+  "out": [
+   [
+    "One place for identity",
+    "Single sign-on and clear access rules across your tools."
+   ],
+   [
+    "Smooth migration",
+    "Cutovers planned around your business hours."
+   ],
+   [
+    "Governed growth",
+    "Policies that scale with every new team and project."
+   ]
+  ],
+  "tools": [
+   "AKS",
+   "App Service",
+   "Functions",
+   "Entra ID",
+   "Azure DevOps",
+   "Bicep",
+   "Terraform",
+   "Monitor"
+  ],
+  "term": [
+   [
+    "$ az account show",
+    "dim"
+   ],
+   [
+    "✓ subscription active",
+    "ok"
+   ],
+   [
+    "$ az aks create --name prod-aks",
+    "dim"
+   ],
+   [
+    "→ provisioning cluster",
+    "dim"
+   ],
+   [
+    "✓ cluster ready",
+    "ok"
+   ]
+  ],
+  "rel": [
+   "aws",
+   "devops",
+   "cybersecurity"
+  ]
+ },
+ {
+  "k": "gcp",
+  "title": "Google Cloud",
+  "sub": "Data-friendly infrastructure on Google Cloud.",
+  "intro": "We design, deploy and operate applications on Google Cloud, using managed services to cut the amount of infrastructure you maintain.",
+  "home": "Managed services, containers and data platforms on Google Cloud.",
+  "items": [
+   [
+    "Cloud Run and GKE",
+    "Run containers with less operational work, on serverless or Kubernetes."
+   ],
+   [
+    "Data platforms",
+    "BigQuery, Pub/Sub and storage designed for growth and clear reporting."
+   ],
+   [
+    "Networking and security",
+    "VPCs, IAM and secrets management set up with least privilege."
+   ],
+   [
+    "Cost and reliability",
+    "Quotas, budgets and uptime targets reviewed on a regular schedule."
+   ]
+  ],
+  "out": [
+   [
+    "Less to maintain",
+    "Managed services replace servers you would otherwise patch."
+   ],
+   [
+    "Ready for data",
+    "A pipeline foundation for analytics and AI later."
+   ],
+   [
+    "Clear costs",
+    "Labels and budgets that tie spend to teams and products."
+   ]
+  ],
+  "tools": [
+   "Cloud Run",
+   "GKE",
+   "BigQuery",
+   "Pub/Sub",
+   "Cloud Build",
+   "Terraform",
+   "IAM"
+  ],
+  "term": [
+   [
+    "$ gcloud config list project",
+    "dim"
+   ],
+   [
+    "✓ project set",
+    "ok"
+   ],
+   [
+    "$ gcloud run deploy api --region asia-south1",
+    "dim"
+   ],
+   [
+    "→ building and deploying",
+    "dim"
+   ],
+   [
+    "✓ revision serving 100% of traffic",
+    "ok"
+   ]
+  ],
+  "rel": [
+   "kubernetes",
+   "azure",
+   "ai"
+  ]
+ },
+ {
+  "k": "kubernetes",
+  "title": "Kubernetes",
+  "sub": "Run containers reliably at any scale.",
+  "intro": "We containerise applications and run them on Kubernetes, so releases are repeatable, scaling is automatic and recovery from failures is fast.",
+  "home": "Containers, clusters and releases that scale and recover on their own.",
+  "items": [
+   [
+    "Containerisation",
+    "Package applications with Docker so they run the same everywhere."
+   ],
+   [
+    "Cluster design",
+    "EKS, AKS, GKE or self-managed clusters sized and secured for your needs."
+   ],
+   [
+    "Deployments",
+    "Helm charts, GitOps and rolling updates with automatic rollback."
+   ],
+   [
+    "Scaling and resilience",
+    "Autoscaling, health checks and resource limits that keep services up."
+   ]
+  ],
+  "out": [
+   [
+    "Releases without downtime",
+    "Rolling updates that users never notice."
+   ],
+   [
+    "Self-healing services",
+    "Failed containers restart on their own, before anyone is paged."
+   ],
+   [
+    "Portable workloads",
+    "Move between clouds without rewriting applications."
+   ]
+  ],
+  "tools": [
+   "Kubernetes",
+   "Docker",
+   "Helm",
+   "Argo CD",
+   "Kustomize",
+   "Prometheus",
+   "Grafana"
+  ],
+  "term": [
+   [
+    "$ kubectl apply -f deploy.yaml",
+    "dim"
+   ],
+   [
+    "✓ deployment configured",
+    "ok"
+   ],
+   [
+    "$ kubectl rollout status deploy/api",
+    "dim"
+   ],
+   [
+    "→ waiting for 3 replicas",
+    "dim"
+   ],
+   [
+    "✓ successfully rolled out",
+    "ok"
+   ]
+  ],
+  "rel": [
+   "devops",
+   "monitoring",
+   "aws"
+  ]
+ },
+ {
+  "k": "docker",
+  "title": "Docker &amp; containers",
+  "sub": "Package once, run the same everywhere.",
+  "intro": "We containerise your applications so builds are consistent, deployments are simple and every environment behaves the same way.",
+  "home": "Containerize applications for consistent builds and easy deployment.",
+  "items": [
+   [
+    "Containerisation",
+    "Turn applications and their dependencies into small, secure images."
+   ],
+   [
+    "Image pipelines",
+    "Automated builds, scanning and tagging pushed to your registry."
+   ],
+   [
+    "Local to production",
+    "Compose setups for development that match what runs in production."
+   ],
+   [
+    "Optimisation and security",
+    "Smaller images, non-root users and patched base layers."
+   ]
+  ],
+  "out": [
+   [
+    "Same result everywhere",
+    "Development, test and production run identical images."
+   ],
+   [
+    "Faster onboarding",
+    "New developers start the whole stack with one command."
+   ],
+   [
+    "Simpler deployments",
+    "Ship an image instead of a long list of server steps."
+   ]
+  ],
+  "tools": [
+   "Docker",
+   "Docker Compose",
+   "Buildx",
+   "Trivy",
+   "GitHub Container Registry",
+   "Amazon ECR"
+  ],
+  "term": [
+   [
+    "$ docker build -t api:2.4.1 .",
+    "dim"
+   ],
+   [
+    "✓ image built · 148 MB",
+    "ok"
+   ],
+   [
+    "$ docker scan api:2.4.1",
+    "dim"
+   ],
+   [
+    "✓ 0 critical vulnerabilities",
+    "ok"
+   ],
+   [
+    "✓ pushed to registry",
+    "ok"
+   ]
+  ],
+  "rel": [
+   "kubernetes",
+   "devops",
+   "cybersecurity"
+  ]
+ },
+ {
+  "k": "devops",
+  "title": "DevOps &amp; CI/CD",
+  "sub": "Ship faster, with fewer surprises.",
+  "intro": "We build the pipelines, environments and habits that let your team release small changes often, with confidence.",
+  "home": "Automated pipelines and environments for faster, safer releases.",
+  "items": [
+   [
+    "CI/CD pipelines",
+    "Build, test and deploy automatically on every change."
+   ],
+   [
+    "Environments",
+    "Consistent development, staging and production setups created from code."
+   ],
+   [
+    "Release strategy",
+    "Blue-green and canary releases with one-click rollback."
+   ],
+   [
+    "Developer workflow",
+    "Branching, code review and checks that keep quality high without slowing people down."
+   ]
+  ],
+  "out": [
+   [
+    "Frequent releases",
+    "Ship small changes daily instead of large ones monthly."
+   ],
+   [
+    "Fewer failures",
+    "Automated tests and checks catch problems before production."
+   ],
+   [
+    "Fast recovery",
+    "Rollbacks in minutes when something does go wrong."
+   ]
+  ],
+  "tools": [
+   "GitHub Actions",
+   "GitLab CI",
+   "Jenkins",
+   "Argo CD",
+   "Docker",
+   "Terraform",
+   "SonarQube"
+  ],
+  "term": [
+   [
+    "$ git push origin main",
+    "dim"
+   ],
+   [
+    "✓ build passed in 38s",
+    "ok"
+   ],
+   [
+    "✓ 214 tests passed",
+    "ok"
+   ],
+   [
+    "→ deploying to production",
+    "dim"
+   ],
+   [
+    "✓ live · v2.4.1 · 0 errors",
+    "ok"
+   ]
+  ],
+  "rel": [
+   "kubernetes",
+   "qa",
+   "monitoring"
+  ]
+ },
+ {
+  "k": "terraform",
+  "title": "Terraform &amp; infrastructure as code",
+  "sub": "Infrastructure you can review, version and repeat.",
+  "intro": "We describe your infrastructure in code, so every environment is created the same way and every change is reviewed like software.",
+  "home": "Infrastructure defined in code, so environments are repeatable and reviewable.",
+  "items": [
+   [
+    "Module design",
+    "Reusable building blocks for networks, clusters and databases."
+   ],
+   [
+    "State and workflows",
+    "Remote state, locking and plan-and-apply pipelines your team can trust."
+   ],
+   [
+    "Drift and compliance",
+    "Detect manual changes and bring environments back to the approved setup."
+   ],
+   [
+    "Multi-cloud",
+    "One approach across AWS, Azure and Google Cloud."
+   ]
+  ],
+  "out": [
+   [
+    "Identical environments",
+    "Development, staging and production built from the same code."
+   ],
+   [
+    "Safer changes",
+    "Every change reviewed in a pull request before it runs."
+   ],
+   [
+    "Faster setup",
+    "New environments in minutes, not weeks."
+   ]
+  ],
+  "tools": [
+   "Terraform",
+   "OpenTofu",
+   "Ansible",
+   "Pulumi",
+   "Bicep",
+   "GitHub Actions"
+  ],
+  "term": [
+   [
+    "$ terraform plan",
+    "dim"
+   ],
+   [
+    "→ 8 to add, 0 to change, 0 to destroy",
+    "dim"
+   ],
+   [
+    "$ terraform apply",
+    "dim"
+   ],
+   [
+    "✓ apply complete · 8 added",
+    "ok"
+   ],
+   [
+    "✓ state saved and locked",
+    "ok"
+   ]
+  ],
+  "rel": [
+   "devops",
+   "azure",
+   "aws"
+  ]
+ },
+ {
+  "k": "monitoring",
+  "title": "Monitoring &amp; observability",
+  "sub": "See what your systems are doing, as it happens.",
+  "intro": "We set up the metrics, logs and alerts that tell you something is wrong before your customers do, and help your team find the cause quickly.",
+  "home": "Metrics, logs and alerts that show problems before customers feel them.",
+  "items": [
+   [
+    "Metrics and dashboards",
+    "Clear views of health, traffic and performance for every service."
+   ],
+   [
+    "Logging and tracing",
+    "Search logs and follow a request across services to find root causes."
+   ],
+   [
+    "Alerting",
+    "Meaningful alerts routed to the right person, without the noise."
+   ],
+   [
+    "SLOs and reporting",
+    "Agree on reliability targets and report against them."
+   ]
+  ],
+  "out": [
+   [
+    "Fewer surprises",
+    "You hear about problems before your customers do."
+   ],
+   [
+    "Faster fixes",
+    "Cut the time from alert to root cause."
+   ],
+   [
+    "Calm on-call",
+    "Alerts that matter, with runbooks that help."
+   ]
+  ],
+  "tools": [
+   "Prometheus",
+   "Grafana",
+   "OpenTelemetry",
+   "ELK",
+   "Datadog",
+   "CloudWatch",
+   "PagerDuty"
+  ],
+  "term": [
+   [
+    "$ monitor status --env production",
+    "dim"
+   ],
+   [
+    "✓ 18 services reporting",
+    "ok"
+   ],
+   [
+    "! p95 latency up 18% on /checkout",
+    "warn"
+   ],
+   [
+    "→ alert sent to on-call",
+    "dim"
+   ],
+   [
+    "✓ resolved · back to baseline",
+    "ok"
+   ]
+  ],
+  "rel": [
+   "kubernetes",
+   "devops",
+   "aws"
+  ]
+ },
+ {
+  "k": "cybersecurity",
+  "title": "Cybersecurity",
+  "sub": "Protect your systems, data and customers.",
+  "intro": "We find weaknesses before attackers do and build security into how you develop, deploy and operate.",
+  "home": "Security reviews, hardening and monitoring for systems and data.",
+  "items": [
+   [
+    "Security assessment",
+    "Reviews of applications, infrastructure and access to find real risks."
+   ],
+   [
+    "Penetration and vulnerability testing",
+    "Controlled testing with a prioritised list of fixes."
+   ],
+   [
+    "Secure delivery",
+    "Dependency scanning, secrets management and checks inside your pipeline."
+   ],
+   [
+    "Monitoring and response",
+    "Alerting, logging and a clear plan for the day something happens."
+   ]
+  ],
+  "out": [
+   [
+    "Known risks, ranked",
+    "A short list of what to fix first, and why."
+   ],
+   [
+    "Security in the pipeline",
+    "Issues caught at commit time, not after release."
+   ],
+   [
+    "Ready to respond",
+    "A tested incident plan your team understands."
+   ]
+  ],
+  "tools": [
+   "OWASP",
+   "SAST and DAST",
+   "IAM",
+   "Vault",
+   "SIEM",
+   "WAF",
+   "Trivy"
+  ],
+  "term": [
+   [
+    "$ scan --target staging --depth full",
+    "dim"
+   ],
+   [
+    "✓ 214 endpoints checked",
+    "ok"
+   ],
+   [
+    "! 3 findings · 1 high",
+    "warn"
+   ],
+   [
+    "→ opening fix tickets",
+    "dim"
+   ],
+   [
+    "✓ re-scan clean",
+    "ok"
+   ]
+  ],
+  "rel": [
+   "devops",
+   "aws",
+   "api"
+  ]
+ },
+ {
+  "k": "api",
+  "title": "API &amp; system integration",
+  "sub": "Connect every system your business relies on.",
+  "intro": "We design and build the APIs, webhooks and data flows that connect your CRM, ERP, payments and partner systems, so information moves without manual work.",
+  "home": "APIs, webhooks and data flows that connect your business systems.",
+  "items": [
+   [
+    "API design",
+    "Clear, versioned REST and GraphQL APIs with documentation developers enjoy."
+   ],
+   [
+    "Third-party integration",
+    "CRM, ERP, payment, shipping and messaging platforms wired in reliably."
+   ],
+   [
+    "Event-driven flows",
+    "Webhooks and queues that retry, log and recover on their own."
+   ],
+   [
+    "Gateway and security",
+    "Authentication, rate limits and monitoring in front of every endpoint."
+   ]
+  ],
+  "out": [
+   [
+    "No more copy-paste",
+    "Data flows between systems automatically."
+   ],
+   [
+    "Reliable under load",
+    "Retries and queues keep integrations running through spikes."
+   ],
+   [
+    "Clear visibility",
+    "Logs and dashboards show every call and every failure."
+   ]
+  ],
+  "tools": [
+   "REST",
+   "GraphQL",
+   "Webhooks",
+   "OpenAPI",
+   "Kafka",
+   "RabbitMQ",
+   "OAuth 2.0",
+   "API gateways"
+  ],
+  "term": [
+   [
+    "$ curl -s api.example.com/v1/orders",
+    "dim"
+   ],
+   [
+    "✓ 200 OK · 41 ms",
+    "ok"
+   ],
+   [
+    "$ curl -X POST /webhooks/payments",
+    "dim"
+   ],
+   [
+    "✓ 201 Created",
+    "ok"
+   ],
+   [
+    "✓ contract tests passed",
+    "ok"
+   ]
+  ],
+  "rel": [
+   "devops",
+   "cybersecurity",
+   "ai"
+  ]
+ },
+ {
+  "k": "qa",
+  "title": "QA &amp; test automation",
+  "sub": "Find problems before your users do.",
+  "intro": "We build automated test suites and release checks that run on every change, so quality is measured, not hoped for.",
+  "home": "Automated testing and release checks that catch problems early.",
+  "items": [
+   [
+    "Test strategy",
+    "Decide what to test, at which level, and what to automate first."
+   ],
+   [
+    "Automated testing",
+    "Unit, API and end-to-end tests that run in your pipeline."
+   ],
+   [
+    "Performance testing",
+    "Load and stress tests that show how systems behave under pressure."
+   ],
+   [
+    "Release gates",
+    "Clear pass and fail criteria before anything reaches production."
+   ]
+  ],
+  "out": [
+   [
+    "Confidence to release",
+    "A green pipeline you can trust."
+   ],
+   [
+    "Faster feedback",
+    "Results in minutes, right on the pull request."
+   ],
+   [
+    "Fewer bugs in production",
+    "Regressions caught long before customers see them."
+   ]
+  ],
+  "tools": [
+   "Playwright",
+   "Cypress",
+   "Selenium",
+   "Jest",
+   "k6",
+   "Postman",
+   "JMeter"
+  ],
+  "term": [
+   [
+    "$ npm test -- --ci",
+    "dim"
+   ],
+   [
+    "✓ 1,240 unit tests passed",
+    "ok"
+   ],
+   [
+    "$ e2e run --browsers chrome,firefox",
+    "dim"
+   ],
+   [
+    "✓ 86 flows passed",
+    "ok"
+   ],
+   [
+    "✓ release gate: green",
+    "ok"
+   ]
+  ],
+  "rel": [
+   "devops",
+   "api",
+   "monitoring"
+  ]
+ },
+ {
+  "k": "ai",
+  "title": "AI &amp; automation",
+  "sub": "Remove repetitive work from your team.",
+  "intro": "We find the tasks that eat your team’s time and automate them, using workflow tools and practical AI where it genuinely helps.",
+  "home": "Workflow automation and practical AI that remove repetitive work.",
+  "items": [
+   [
+    "Process discovery",
+    "Map your workflows and pick the ones worth automating first."
+   ],
+   [
+    "Workflow automation",
+    "Connect tools and trigger actions without manual hand-offs."
+   ],
+   [
+    "AI assistants",
+    "Search, summarise and answer questions over your own documents and data."
+   ],
+   [
+    "Human in the loop",
+    "Review steps and audit trails so people stay in control."
+   ]
+  ],
+  "out": [
+   [
+    "Hours back every week",
+    "Routine work handled automatically."
+   ],
+   [
+    "Consistent results",
+    "The same steps, done the same way, every time."
+   ],
+   [
+    "Control and traceability",
+    "Every automated action logged and reviewable."
+   ]
+  ],
+  "tools": [
+   "Python",
+   "LLM APIs",
+   "n8n",
+   "Airflow",
+   "Vector search",
+   "Webhooks"
+  ],
+  "term": [
+   [
+    "$ agent run triage --inbox support",
+    "dim"
+   ],
+   [
+    "→ reading 120 new tickets",
+    "dim"
+   ],
+   [
+    "✓ 94 routed automatically",
+    "ok"
+   ],
+   [
+    "→ 26 sent to a person",
+    "dim"
+   ],
+   [
+    "✓ review queue ready",
+    "ok"
+   ]
+  ],
+  "rel": [
+   "api",
+   "devops",
+   "cybersecurity"
+  ]
+ }
+]
