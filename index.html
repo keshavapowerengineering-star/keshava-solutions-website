@@ -56,8 +56,10 @@
       <svg aria-hidden="true"><use href="#k-mark"/></svg>
       <b>Keshava <span>Solutions</span></b>
     </a>
-    <nav aria-label="Primary"><ul>
-      <li><a href="#services">Services</a></li>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainnav"><span></span><span></span><span></span></button>
+    <nav id="mainnav" aria-label="Primary"><ul>
+      <li class="has-menu"><a href="#services" aria-haspopup="true" aria-expanded="false">Services <i class="car" aria-hidden="true"></i></a>
+        <div class="mega" role="menu" aria-label="All services"><div class="mega-grid"><div class="mcol"><h5>Cloud</h5><a role="menuitem" href="services/aws.html">AWS</a><a role="menuitem" href="services/azure.html">Azure</a><a role="menuitem" href="services/gcp.html">Google Cloud</a></div><div class="mcol"><h5>Platform and delivery</h5><a role="menuitem" href="services/kubernetes.html">Kubernetes</a><a role="menuitem" href="services/docker.html">Docker &amp; containers</a><a role="menuitem" href="services/devops.html">DevOps &amp; CI/CD</a><a role="menuitem" href="services/terraform.html">Terraform &amp; infrastructure as code</a><a role="menuitem" href="services/monitoring.html">Monitoring &amp; observability</a></div><div class="mcol"><h5>Security, apps and AI</h5><a role="menuitem" href="services/cybersecurity.html">Cybersecurity</a><a role="menuitem" href="services/api.html">API &amp; system integration</a><a role="menuitem" href="services/qa.html">QA &amp; test automation</a><a role="menuitem" href="services/ai.html">AI &amp; automation</a></div></div><a class="mega-all" href="#services">See all services &rarr;</a></div></li>
       <li><a href="#devops">DevOps &amp; APIs</a></li>
       <li><a href="#products">Products</a></li>
       <li><a href="#approach">Approach</a></li>
@@ -242,7 +244,7 @@
         <a class="brand" href="#top" aria-label="Back to top"><svg aria-hidden="true"><use href="#k-mark"/></svg><b>Keshava <span>Solutions</span></b></a>
         <p class="mono" style="margin-top:18px">IT services, consulting<br>and products</p>
       </div>
-      <div><h4>Services</h4><ul><li><a href="services/aws.html">AWS</a></li><li><a href="services/azure.html">Azure</a></li><li><a href="services/kubernetes.html">Kubernetes</a></li><li><a href="services/devops.html">DevOps &amp; CI/CD</a></li><li><a href="services/cybersecurity.html">Cybersecurity</a></li><li><a href="#services">All services</a></li></ul></div>
+      <div><h4>Services</h4><ul><li><a href="services/aws.html">AWS</a></li><li><a href="services/azure.html">Azure</a></li><li><a href="services/gcp.html">Google Cloud</a></li><li><a href="services/kubernetes.html">Kubernetes</a></li><li><a href="services/docker.html">Docker &amp; containers</a></li><li><a href="services/devops.html">DevOps &amp; CI/CD</a></li><li><a href="services/terraform.html">Terraform &amp; infrastructure as code</a></li><li><a href="services/monitoring.html">Monitoring &amp; observability</a></li><li><a href="services/cybersecurity.html">Cybersecurity</a></li><li><a href="services/api.html">API &amp; system integration</a></li><li><a href="services/qa.html">QA &amp; test automation</a></li><li><a href="services/ai.html">AI &amp; automation</a></li><li><a href="#services">All services</a></li></ul></div>
       <div><h4>Products</h4><ul><li><a href="#products">Ratevya</a></li><li><a href="#products">Nirikhshan</a></li></ul></div>
       <div><h4>Contact</h4><ul><li><a href="tel:+919938906602">+91 99389 06602</a></li><li><a href="mailto:hello@keshavasolutions.com">hello@keshavasolutions.com</a></li><li><a href="#approach">Approach</a></li></ul></div>
     </div>
@@ -253,5 +255,6 @@
 
 <script src="assets/js/background.js" defer></script>
 <script src="assets/js/home.js" defer></script>
+<script src="assets/js/nav.js" defer></script>
 </body>
 </html>

@@ -170,3 +170,39 @@ a.svc:hover h3{color:var(--saffron)}
 .float{position:fixed;right:20px;bottom:20px;z-index:6;display:inline-flex;align-items:center;gap:10px;padding:8px 20px 8px 10px;border-radius:999px;background:rgba(10,10,16,.9);border:1px solid rgba(255,164,59,.5);box-shadow:0 0 28px rgba(255,95,162,.25);font-weight:600;font-size:.9rem;backdrop-filter:blur(8px);transition:box-shadow .3s}
 .float:hover{box-shadow:0 0 36px rgba(255,164,59,.45)}
 .float svg{width:24px;height:24px}
+
+/* ---- Services menu (all services) ---- */
+.nav ul{align-items:center}
+.nav li{display:flex;align-items:center;height:64px}
+.has-menu{position:relative}
+.has-menu>a{display:inline-flex;align-items:center;gap:8px}
+.car{width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+.mega{position:absolute;top:100%;left:-24px;width:min(820px,92vw);display:none;padding:22px 24px 16px;background:rgba(9,9,15,.99);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:0 0 20px 20px;box-shadow:0 30px 70px rgba(0,0,0,.55)}
+.has-menu:hover .mega,.has-menu:focus-within .mega,.has-menu.open .mega{display:block}
+.has-menu:hover .car,.has-menu.open .car{transform:rotate(225deg) translateY(-2px)}
+.mega-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px 28px}
+.mcol h5{font:500 .68rem var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--saffron);margin:0 0 10px}
+.mega .mcol a{display:block;padding:8px 10px;margin:0 -10px;border-radius:10px;font-size:.92rem;color:var(--text);transition:background .2s,color .2s}
+.mega .mcol a:hover,.mega .mcol a:focus-visible{background:rgba(255,255,255,.06);color:var(--saffron)}
+.mega-all{display:inline-block;margin-top:12px;padding:8px 0;font-size:.85rem;color:var(--muted)}
+.mega-all:hover{color:var(--text)}
+.burger{display:none;width:42px;height:42px;border:1px solid var(--line);border-radius:12px;background:transparent;cursor:pointer;padding:0;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+.burger span{display:block;width:18px;height:2px;background:var(--text);border-radius:2px;transition:transform .2s,opacity .2s}
+.nav.open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav.open .burger span:nth-child(2){opacity:0}
+.nav.open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media (max-width:760px){
+  .burger{display:inline-flex;order:3}
+  .nav .wrap{flex-wrap:nowrap}
+  .nav .pill{margin-left:auto;order:2}
+  .nav nav{position:absolute;top:64px;left:0;right:0}
+  .nav.open ul{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 16px;background:rgba(7,7,12,.98);border-bottom:1px solid var(--line);max-height:calc(100vh - 64px);overflow:auto}
+  .nav.open li{display:block;height:auto}
+  .nav.open li>a{display:flex;justify-content:space-between;padding:14px 0;font-size:1rem;border-bottom:1px solid var(--line)}
+  .mega{position:static;width:auto;padding:6px 0 10px;background:none;border:0;box-shadow:none;border-radius:0}
+  .has-menu:hover .mega,.has-menu:focus-within .mega{display:none}
+  .has-menu.open .mega{display:block}
+  .mega-grid{grid-template-columns:1fr;gap:4px}
+  .mcol h5{margin:12px 0 4px}
+  .mega .mcol a{padding:10px 8px;border-bottom:0}
+}

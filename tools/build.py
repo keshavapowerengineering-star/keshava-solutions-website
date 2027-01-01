@@ -25,6 +25,16 @@ YEAR = datetime.date.today().year
 
 D = json.load(open(ROOT / 'data/services.json'))
 BY = {d['k']: d for d in D}
+
+GROUPS = [('Cloud', ['aws', 'azure', 'gcp']),
+          ('Platform and delivery', ['kubernetes', 'docker', 'devops', 'terraform', 'monitoring']),
+          ('Security, apps and AI', ['cybersecurity', 'api', 'qa', 'ai'])]
+_T = {d['k']: d['title'] for d in D}
+assert sorted(k for _, ks in GROUPS for k in ks) == sorted(_T), 'every service must be in the menu'
+SVC_MENU = ''.join(
+    '<div class="mcol"><h5>%s</h5>%s</div>' % (g, ''.join('<a role="menuitem" href="@ROOT@services/%s.html">%s</a>' % (k, _T[k]) for k in ks))
+    for g, ks in GROUPS)
+FOOT_SVCS = ''.join('<li><a href="@ROOT@services/%s.html">%s</a></li>' % (d['k'], d['title']) for d in D)
 esc = lambda x: html.escape(html.unescape(x), quote=True)
 plain = lambda x: html.unescape(x)
 
@@ -51,8 +61,10 @@ HEADER = '''<header class="nav">
       <svg aria-hidden="true"><use href="#k-mark"/></svg>
       <b>Keshava <span>Solutions</span></b>
     </a>
-    <nav aria-label="Primary"><ul>
-      <li><a href="@HOME@#services">Services</a></li>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainnav"><span></span><span></span><span></span></button>
+    <nav id="mainnav" aria-label="Primary"><ul>
+      <li class="has-menu"><a href="@HOME@#services" aria-haspopup="true" aria-expanded="false">Services <i class="car" aria-hidden="true"></i></a>
+        <div class="mega" role="menu" aria-label="All services"><div class="mega-grid">@SVCMENU@</div><a class="mega-all" href="@HOME@#services">See all services &rarr;</a></div></li>
       <li><a href="@HOME@#devops">DevOps &amp; APIs</a></li>
       <li><a href="@HOME@#products">Products</a></li>
       <li><a href="@HOME@#approach">Approach</a></li>
@@ -70,7 +82,7 @@ FOOTER = '''<footer class="foot">
         <a class="brand" href="@HOME@#top" aria-label="Back to top"><svg aria-hidden="true"><use href="#k-mark"/></svg><b>Keshava <span>Solutions</span></b></a>
         <p class="mono" style="margin-top:18px">IT services, consulting<br>and products</p>
       </div>
-      <div><h4>Services</h4><ul><li><a href="@ROOT@services/aws.html">AWS</a></li><li><a href="@ROOT@services/azure.html">Azure</a></li><li><a href="@ROOT@services/kubernetes.html">Kubernetes</a></li><li><a href="@ROOT@services/devops.html">DevOps &amp; CI/CD</a></li><li><a href="@ROOT@services/cybersecurity.html">Cybersecurity</a></li><li><a href="@HOME@#services">All services</a></li></ul></div>
+      <div><h4>Services</h4><ul>@FOOTSVCS@<li><a href="@HOME@#services">All services</a></li></ul></div>
       <div><h4>Products</h4><ul><li><a href="@HOME@#products">Ratevya</a></li><li><a href="@HOME@#products">Nirikhshan</a></li></ul></div>
       <div><h4>Contact</h4><ul><li><a href="tel:@PHONE_TEL@">@PHONE@</a></li><li><a href="mailto:@EMAIL@">@EMAIL@</a></li><li><a href="@HOME@#approach">Approach</a></li></ul></div>
     </div>
@@ -82,7 +94,7 @@ FOOTER = '''<footer class="foot">
 
 
 def fill(t, root, home):
-    return (t.replace('@ROOT@', root).replace('@HOME@', home).replace('@EMAIL@', EMAIL)
+    return (t.replace('@SVCMENU@', SVC_MENU).replace('@FOOTSVCS@', FOOT_SVCS).replace('@ROOT@', root).replace('@HOME@', home).replace('@EMAIL@', EMAIL)
              .replace('@PHONE_TEL@', PHONE_TEL).replace('@PHONE@', PHONE).replace('@YEAR@', str(YEAR))
              .replace('@FOOTNOTE@', ' Contact details and copy are draft.' if DRAFT else ''))
 
@@ -121,7 +133,7 @@ def page(title, desc, path, root, home, main, scripts, extra='', robots=None):
     h = head(title, desc, path, root, extra)
     if robots:
         h = h.replace('<meta name="theme-color"', f'<meta name="robots" content="{robots}">\n<meta name="theme-color"', 1)
-    js = ''.join(f'<script src="{root}assets/js/{s}" defer></script>\n' for s in scripts)
+    js = ''.join(f'<script src="{root}assets/js/{s}" defer></script>\n' for s in list(scripts) + ['nav.js'])
     return h + fill(TOP + HEADER, root, home) + main + '\n' + fill(FOOTER, root, home) + '\n' + js + '</body>\n</html>\n'
 
 
