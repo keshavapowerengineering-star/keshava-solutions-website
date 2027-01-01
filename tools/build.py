@@ -15,6 +15,8 @@ import json, os, html, pathlib, datetime
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = os.environ.get('SITE_URL', 'https://keshavapowerengineering-star.github.io/keshava-solutions-website').rstrip('/')
+if os.environ.get('CF_PAGES') and not os.environ.get('SITE_URL'):
+    print('WARNING: SITE_URL is not set, so canonical links and the sitemap will use the GitHub Pages address. Set SITE_URL in the Cloudflare Pages build settings.')
 EMAIL = os.environ.get('CONTACT_EMAIL', 'hello@keshavasolutions.com')
 PHONE = os.environ.get('CONTACT_PHONE', '+91 99389 06602')
 PHONE_TEL = ''.join(c for c in PHONE if c.isdigit() or c == '+')
